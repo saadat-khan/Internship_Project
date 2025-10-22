@@ -14,3 +14,7 @@
     color: cyan;
     font: 32px;
 }
+.button{
+    flex: auto;
+    padding: 2.5px;
+}
